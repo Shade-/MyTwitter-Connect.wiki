@@ -1,7 +1,7 @@
 ```
 This documentation is in early development stages like the plugin.
 Although it is correct, it may contain grammar errors and wrong images.
-Please don\'t blame on me!
+Please don't blame on me!
 ```
 
 ## Requirements
