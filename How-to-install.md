@@ -1,9 +1,3 @@
-```
-This documentation is in early development stages like the plugin.
-Although it is correct, it may contain grammar errors and wrong images.
-Please don't blame on me!
-```
-
 ## Requirements
 
 * MyBB, of course. MyTwitter Connect works only with 1.6.x MyBB installations.
@@ -43,21 +37,22 @@ Open your Admin Control Panel and, within the Plugins section, **Install & Activ
 
 As you may now notice, if you try to login clicking the button in your Forum's header you will be prompted with the following message:
 
-![Configuration missing](http://f.cl.ly/items/0p0A1X1D0f3K2i2s071L/Schermata%2004-2456400%20alle%2018.33.01.png)
+![Configuration missing](http://img339.imageshack.us/img339/1268/schermata042456408alle1.png)
 
 It means you haven't configured the Consumer Key or the Secret of your Twitter application. They are both long alphanumeric strings which are required for the plugin to exchange data between your board and your Twitter Application.
 
 Open [Twitter Developers][1] and copy your application Consumer Key and Secret. You will need to paste them into MyTwitter Connect settings placed into your Admin Control Panel.
 
-![App keys](http://f.cl.ly/items/1U403v0I2K3a1M0m0i0M/Schermata%2004-2456400%20alle%2018.37.04%20copia.png)
+![App keys](http://img802.imageshack.us/img802/1268/schermata042456408alle1.png)
 
 Copy them into your ACP.
 
-![ACP fill-in](http://f.cl.ly/items/392p3X3X2L2y2y043G2H/Schermata%2004-2456400%20alle%2018.42.30%20copia.png)
+![ACP fill-in](http://img692.imageshack.us/img692/1268/schermata042456408alle1.png)
 
 And you're done. Now you can use MyTwitter Connect to login and register through Twitter!
 
-At this point you can read the extended documentation (not available yet) to enrich your experience with MyTwitter Connect.
+At this point you can read the [extended documentation][2] to enrich your experience with MyTwitter Connect.
 
 [1]: https://dev.twitter.com/apps
+[2]: https://github.com/Shade-/MyTwitter-Connect/wiki/Extended-documentation
 [3]: https://github.com/frostschutz/PluginLibrary
