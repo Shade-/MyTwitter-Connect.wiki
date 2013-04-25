@@ -1,4 +1,4 @@
-MyTwitter Connect comes with 19 settings you can adjust dependently on your needs. You can control many aspects and boost up your MFC copy, building up a rich user experience with ease.
+MyTwitter Connect comes with 13 settings you can adjust dependently on your needs. You can control many aspects and boost up your MFC copy, building up a rich user experience with ease.
 
 This document contains all the settings MyTwitter Connect is shipped with, commented and explained one-by-one with tips and tricks you can use to enrich your experience with the plugin.
 
@@ -15,10 +15,10 @@ This document contains all the settings MyTwitter Connect is shipped with, comme
 MyTwitter Connect edits the `header_welcomeblock_guest` template. It adds the following piece of code:
 
 ```
-&mdash; <a href="{$mybb->settings['bburl']}/myfbconnect.php?action=fblogin">{$lang->myfbconnect_login}</a>
+&mdash; <a href="{$mybb->settings['bburl']}/mytwconnect.php?action=twlogin">{$lang->mytwconnect_login}</a>
 ```
 
-You might place the `myfbconnect.php?action=fblogin` link wherever you want in your templates. When the user clicks on it, it the login/registration process will immediately start up.
+You might place the `mytwconnect.php?action=twlogin` link wherever you want in your templates. When the user clicks on it, it the login/registration process will immediately start up.
 
 # Using an image instead of a button
 
@@ -30,7 +30,7 @@ If you want to use an image instead of a sad link, you can. Simply follow these 
 
 Save to your computer whatever Twitter login image you want. I'd recommend using the following:
 
-![](http://f.cl.ly/items/2R3C47062C2Q1e1N2t1W/Twitterbutton.png)
+![](http://f.cl.ly/items/2S3t1q2J383L3C221j3I/twitter.png)
 
 It has been created by **Chris Wallace** from *365psd.com*.
 
@@ -41,10 +41,10 @@ Lastly, upload the image to your /images folder.
 Open your `header_welcomeblock_guest` template and find:
 
 ```
-<a href="{$mybb->settings['bburl']}/myfbconnect.php?action=fblogin">{$lang->myfbconnect_login}</a>
+<a href="{$mybb->settings['bburl']}/mytwconnect.php?action=twlogin">{$lang->mytwconnect_login}</a>
 ```
 
-Replace `{$lang->myfbconnect_login}` with the following code:
+Replace `{$lang->mytwconnect_login}` with the following code:
 
 ```
 <img src="/images/imagename.extension" />
