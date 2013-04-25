@@ -55,31 +55,31 @@ Replace `imagename.extension` with whatever you have named the image and you're 
 # Configuration options
 ## 1. Master Switch
 
-![](http://img856.imageshack.us/img856/8022/schermata042456400alle2.png)
+![](http://f.cl.ly/items/3G2A2T1x0J3P3o2T050z/Schermata%2004-2456408%20alle%2012.04.45.png)
 
 This is the main option which controls everything. Disabling it means totally deactivating the plugin. Everything will refuse to work and every attempt to login with Twitter will "fail" (the user will be simply redirected to your Homepage).
 
 This is very useful if you want to temporary disable the plugin without uninstalling it.
 
-## 2. App ID
+## 2. Consumer Key
 
-![](http://img844.imageshack.us/img844/8022/schermata042456400alle2.png)
+![](http://f.cl.ly/items/3Y2c0J1t3L3931171D1m/Schermata%2004-2456408%20alle%2012.05.10.png)
 
-The App ID is one of the required fields and should be filled with the Twitter Application ID token according to the instructions provided into the [installation doc][1]. Nothing more to say about it.
+The Consumer Key is one of the required fields and should be filled with the Twitter Consumer ID token according to the instructions provided in the [installation doc][1]. Nothing more to say about it.
 
-## 3. App Secret
+## 3. Consumer Secret
 
-![](http://imageshack.us/a/img842/8022/schermata042456400alle2.png)
+![](http://f.cl.ly/items/1f2N29261K3A3t1c2Q16/Schermata%2004-2456408%20alle%2012.05.15.png)
 
-The App Secret is one of the required fields and should be filled with the Twitter Application Secret token according to the instructions provided into the [installation doc][1]. Nothing more to say about it.
+The Consumer Secret is one of the required fields and should be filled with the Twitter Consumer Secret token according to the instructions provided in the [installation doc][1]. Nothing more to say about it.
 
 ## 4. One-click registration
 
-![](http://imageshack.us/a/img547/8022/schermata042456400alle2.png)
+![](http://f.cl.ly/items/2P080U3N3o0u2p3V2u0n/Schermata%2004-2456408%20alle%2012.05.24.png)
 
 MyTwitter Connect comes with 2 different types of registration. Both of them are great, but you have to choose unfortunately.
 
-If this option is **enabled**, the plugin lets you register through Twitter with only one click and one front-end redirect. This means that every user who would like to login into your board and he doesn't have a registered account will be registered and logged in with a single click of a button.
+If this option is **enabled**, the plugin lets you register through Twitter with only one click and one front-end redirect. This means that every user who would like to login into your board and he doesn't have a registered account will be registered and logged in with a single click of a button. A fictional email will be generated automatically using the user's Twitter ID and your board's name. This obviously can't receive emails but it's a workaround to prevent the datahandler to throw an error when validating the email. **It is strongly recommended to ask the user to change his email in the PM that you can automatically send him.**
 
 With this option **disabled**, every user who hasn't got a registered account and logs in with Twitter will be prompted to choose a new username and eventually an email address different from his Twitter one. By default, inputs will be filled with his existing Twitter data but they'll be able to choose whatever username and email they'll want. In addition to this they'll be asked to select what data to import from Twitter, respecting their privacy in a better way than the simple one-click registration process.
 
@@ -87,7 +87,7 @@ I'd recommend to disable this option, although it is enabled by default. Privacy
 
 ## 5. After registration usergroup
 
-![](http://imageshack.us/a/img515/8022/schermata042456400alle2.png)
+![](http://f.cl.ly/items/1T3a2j3f2D162C1X1G0t/Schermata%2004-2456408%20alle%2012.05.36.png)
 
 This option lets you specify an usergroup to put the Twitter-registered users straight after they register. By default it's set to 2, which equals to "Registered" usergroup, but I'd recommend to create a specific usergroup with some unique styles (or permissions, if you want to). This will lead into a smoother user experience: Twitter users will be immediately recognized by their username's color, for example.
 
