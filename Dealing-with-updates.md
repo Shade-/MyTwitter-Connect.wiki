@@ -28,4 +28,6 @@ Well, I don't know why you want to do it, but it's a legitimate question. Runnin
 
 ![](http://f.cl.ly/items/0T1m102H2j091P0X1w0h/Schermata%2004-2456402%20alle%2019.06.12.png)
 
+All images are taken from [MyFacebook Connect][1] documentation since they are practically the same on MyTwitter Connect.
+
 [1]: https://github.com/Shade-/MyFacebook-Connect
