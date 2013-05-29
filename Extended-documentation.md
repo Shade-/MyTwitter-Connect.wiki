@@ -4,7 +4,7 @@ This document contains all the settings MyTwitter Connect is shipped with, comme
 
 # Plugin overview
 
-> **Version** 1.0  
+> **Version** 1.0.1  
 > **Adds templates** Yes (6)  
 > **Edits templates** Yes (1)  
 > **Edits core files** No
