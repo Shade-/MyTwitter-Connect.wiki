@@ -1,6 +1,6 @@
 ## 1.0.1
 
-* Small performance optimizations
+* Fixed a medium risk SQL Injection vulnerability
 
 ## 1.0
 
