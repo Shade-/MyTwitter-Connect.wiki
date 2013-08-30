@@ -3,6 +3,7 @@
 * MyBB, of course. MyTwitter Connect works only with 1.6.x MyBB installations.
 * [PluginLibrary][3], a set of useful functions for MyBB which lets MyTwitter Connect install on your board
 * 10 minutes of your time
+* cURL installed and running on your PHP server
 
 ## 1. Create a Twitter application
 
