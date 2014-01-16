@@ -22,7 +22,7 @@ In Website, enter your fully-qualified board's URL without the final index.php. 
 
 Accept Twitter's policy, fill in the CAPTCHA and finally create the application.
 
-Then it's time to change the application's settings. Open your application and open the *Settings* tab. Scroll down until you find **Allow this application to be used to Sign in with Twitter** and enable it.
+Then it's time to change the application's settings. Open your application and open the *Settings* tab. Scroll down until you find **Allow this application to be used to Sign in with Twitter** and enable it. Also, choose **Read/write access** if you are willing to use the **tweet on user's timeline** feature, otherwise set it to **Read access**.
 
 Save, and you're ready to read on.
 
