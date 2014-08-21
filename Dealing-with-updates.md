@@ -1,6 +1,6 @@
 MyTwitter Connect has been built with the same simple, yet powerful upgrading system [MyFacebook Connect][1] has been built with. Forget the old "Uninstall - Reinstall" procedures you were used to, because this plugin can be updated "on-the-fly" without losing any setting or data.
 
-# How it works and how to upgrade
+### How it works and how to upgrade
 
 Every time a new version comes out, either minor or major, if there are noticeable changes you will be notified and asked to run an upgrade script within your Admin Control Panel.
 
@@ -10,7 +10,7 @@ At every release, all you have to do is **upload all the files, overwriting old 
 
 It's just simple as clicking that link which will execute the upgrade script.
 
-# The upgrade script
+###  The upgrade script
 
 The upgrade script contains all the noticeable changes made for every specific version. Once you start its execution, it will perform a check against your current installed version and all the upgrades available for every specific version of the plugin.
 
