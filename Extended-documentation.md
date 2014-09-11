@@ -41,7 +41,7 @@ Lastly, upload the image to your /images folder.
 Open your `header_welcomeblock_guest` template and find:
 
 ```
-<a href="{$mybb->settings['bburl']}/mytwconnect.php?action=twlogin">{$lang->mytwconnect_login}</a>
+<a href="{$mybb->settings['bburl']}/mytwconnect.php?action=login">{$lang->mytwconnect_login}</a>
 ```
 
 Replace `{$lang->mytwconnect_login}` with the following code:
