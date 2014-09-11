@@ -15,7 +15,7 @@ This document contains all the settings MyTwitter Connect is shipped with, comme
 MyTwitter Connect edits the `header_welcomeblock_guest` template. It adds the following piece of code:
 
 ```
-&mdash; <a href="{$mybb->settings['bburl']}/mytwconnect.php?action=twlogin">{$lang->mytwconnect_login}</a>
+<a href="{$mybb->settings['bburl']}/mytwconnect.php?action=login">{$lang->mytwconnect_login}</a>
 ```
 
 You might place the `mytwconnect.php?action=twlogin` link wherever you want in your templates. When the user clicks on it, it the login/registration process will immediately start up.
